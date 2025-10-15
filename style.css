@@ -1,0 +1,28 @@
+body {
+    background-color: #f5f7fa;
+    font-family: Arial, sans-serif;
+  }
+  
+  .card {
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  }
+  
+  .completed {
+    text-decoration: line-through;
+    color: gray;
+  }
+  
+  .is-invalid {
+    border: 2px solid red;
+  }
+  
+  button {
+    transition: all 0.2s ease-in-out;
+  }
+  
+  button:hover {
+    transform: scale(1.05);
+  }
+  
